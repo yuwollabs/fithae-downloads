@@ -1,8 +1,8 @@
-# 핏해 · fithae.
+# fithae.
 
 안드로이드에서 헬스장 루틴을 추천받고 근력·유산소 운동을 기록할 수 있습니다.
 
-**[안드로이드용 핏해 다운로드](https://github.com/yuwollabs/fithae-downloads/releases/latest/download/fithae.apk)**  
+**[안드로이드용 fithae. 다운로드](https://github.com/yuwollabs/fithae-downloads/releases/latest/download/fithae.apk)**  
 [최신 버전 변경 내용](https://github.com/yuwollabs/fithae-downloads/releases/latest)
 
 ## 처음 설치할 때
@@ -13,6 +13,6 @@
 
 ## 다음 업데이트부터
 
-앱을 열면 최신 버전을 확인합니다. **업데이트**를 누르면 APK의 서명과 버전을 확인한 뒤 Android 설치 화면을 엽니다. 핏해에서 처음 업데이트할 때 설치 출처 확인이 한 번 더 나올 수 있습니다. **나중에**를 선택한 업데이트는 설정의 **새 버전 확인**에서도 다시 확인할 수 있습니다.
+앱을 열면 최신 버전을 확인합니다. **업데이트**를 누르면 APK의 서명과 버전을 확인한 뒤 Android 설치 화면을 엽니다. 앱에서 처음 업데이트할 때 설치 출처 확인이 한 번 더 나올 수 있습니다. **나중에**를 선택한 업데이트는 설정의 **새 버전 확인**에서도 다시 확인할 수 있습니다.
 
 업데이트 확인에는 운동 기록이나 신체정보를 보내지 않습니다. 운동 기록은 휴대폰에 보관됩니다.
